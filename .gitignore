@@ -13,3 +13,6 @@ firmware/.pio
 # Notas de contexto para el asistente de IA (no son parte del entregable)
 CLAUDE.md
 AGENTS.md
+
+# Documentos de trabajo del reporte
+docs/
