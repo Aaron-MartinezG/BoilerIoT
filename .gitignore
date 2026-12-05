@@ -1,0 +1,15 @@
+firmware/**/config.h
+web/node_modules
+web/.next
+web/.env*
+!web/.env.example
+
+.vercel
+
+# Compilación de PlatformIO (se regenera con pio run)
+firmware/.pio
+# Configuración local de herramientas
+.claude/
+# Notas de contexto para el asistente de IA (no son parte del entregable)
+CLAUDE.md
+AGENTS.md
